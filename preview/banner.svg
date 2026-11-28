@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b33"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#58a6ff" stop-opacity=".35"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#bc8cff" stop-opacity=".30"/><stop offset="1" stop-color="#bc8cff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="900" height="230" rx="14" fill="url(#bg)" stroke="#30363d"/>
+<circle cx="140" cy="40" r="160" fill="url(#g1)"><animate attributeName="cx" values="140;260;140" dur="12s" repeatCount="indefinite"/></circle>
+<circle cx="780" cy="200" r="170" fill="url(#g2)"><animate attributeName="cx" values="780;650;780" dur="14s" repeatCount="indefinite"/></circle>
+<text x="48" y="62" fill="#8b949e" font-size="15" font-family="monospace">&lt;/&gt; olá, mundo — eu sou o</text>
+<text x="48" y="118" fill="url(#ac)" font-size="52" font-weight="700">Miguel Chagas Maciel</text>
+<text x="48" y="152" fill="#c9d1d9" font-size="20">Estudante de Engenharia de Software · IDP</text>
+<g font-family="monospace" font-size="16" fill="#7ee787">
+<text x="48" y="196">$ <tspan fill="#c9d1d9">construindo</tspan><tspan fill="#58a6ff"> backend, segurança e ferramentas dev</tspan>
+<animate attributeName="opacity" values="1;1;0.35;1" dur="3s" repeatCount="indefinite"/></text>
+<rect x="650" y="182" width="9" height="18" fill="#7ee787"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</g></svg>
