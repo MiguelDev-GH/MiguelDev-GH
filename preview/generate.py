@@ -1,6 +1,7 @@
-"""Gera os SVGs 'flutuantes' do perfil. Sem fundo, sem card, sem borda.
-Um halo na cor do fundo do GitHub escuro (#0d1117) garante leitura no tema claro
-e some no tema escuro."""
+"""Generates the floating profile SVGs. No background, no card, no border.
+A halo in GitHub's dark background color (#0d1117) keeps text readable on the
+light theme and disappears on the dark theme."""
+import os
 import base64, io, re
 from PIL import Image
 
@@ -8,7 +9,7 @@ HALO = "#0d1117"
 WHITE, TXT, MUTED, DIM = "#f5f5f5", "#d4d4d4", "#a3a3a3", "#737373"
 SANS = "'Helvetica Neue',Helvetica,Arial,sans-serif"
 MONO = "'SFMono-Regular',Menlo,Consolas,monospace"
-ICONS = "/tmp/claude-0/-home-user/37a68e43-fca8-5d0e-a3e7-cf44e48012f5/scratchpad/icons/node_modules/simple-icons/icons/"
+ICONS = os.environ.get("ICONS", "node_modules/simple-icons/icons/").rstrip("/") + "/"
 
 def icon_path(name):
     return re.search(r' d="([^"]+)"', open(ICONS + name + ".svg").read()).group(1)
@@ -46,30 +47,28 @@ def ico(name, x, y, s=18):
 # ---------- banner
 open("banner.svg", "w").write(svg(900, 220,
     f'<image x="16" y="22" width="176" height="176" href="data:image/png;base64,{icon_b64()}"/>'
-    + label(248, 78, "Engenharia de Software · IDP")
+    + label(248, 78, "Full-stack developer")
     + f'<text x="246" y="128" fill="{WHITE}" font-family="{SANS}" font-size="42" font-weight="700" letter-spacing="-1">Miguel Chagas Maciel</text>'
-    f'<text x="248" y="160" fill="{MUTED}" font-family="{SANS}" font-size="16">Backend, segurança e ferramentas para quem desenvolve.</text>'
+    f'<text x="248" y="160" fill="{MUTED}" font-family="{SANS}" font-size="16">Leading tech projects, automating delivery, building agent workflows.</text>'
     + motif(248, 182, 10),
     f'<line x1="220" y1="44" x2="220" y2="176" stroke="{DIM}" stroke-opacity=".6"/>'))
 
-# ---------- sobre
-rows = [("Formação", "Eng. de Software · 4º período · IDP"),
-        ("Desde", "Fevereiro de 2025"),
-        ("Monitoria", "Estrutura de Dados e TAA · IDP"),
-        ("Foco", "Go, segurança e infraestrutura")]
+# ---------- about
+rows = [("Education", "Software Engineering · IDP"),
+        ("TA", "Data Structures and TAA"),
+        ("Focus", "Project management, CI/CD, AI agents")]
 b = "".join(label(0, 62+i*34, k, MUTED, 10) +
             f'<text x="104" y="{62+i*34}" fill="{TXT}" font-family="{SANS}" font-size="14">{v}</text>'
             for i, (k, v) in enumerate(rows))
 y = 62 + len(rows)*34
-b += label(0, y, "Ambiente", MUTED, 10)
+b += label(0, y, "Setup", MUTED, 10)
 b += ico("archlinux", 104, y-14) + f'<text x="130" y="{y}" fill="{TXT}" font-family="{SANS}" font-size="14">Arch Linux</text>'
 b += ico("ubuntu", 226, y-14) + f'<text x="252" y="{y}" fill="{TXT}" font-family="{SANS}" font-size="14">Ubuntu</text>'
-open("sobre.svg", "w").write(section(420, 220, "Sobre", b))
+open("about.svg", "w").write(section(420, 220, "About", b))
 
-# ---------- agora
-now = [("Omni", "Go", "Monitoramento e segurança"),
-       ("WebFVM", "Go", "Linux desktop no navegador"),
-       ("BenTester", "Python", "Pentester com IA, em equipe")]
+# ---------- now
+now = [("Omni", "Go", "Monitoring and security"),
+       ("BenTester", "Python", "AI-powered pentester, team project")]
 b = ""
 for i, (n, l, d) in enumerate(now):
     y = 62 + i*44
@@ -77,15 +76,14 @@ for i, (n, l, d) in enumerate(now):
           f'<text x="18" y="{y}" fill="{WHITE}" font-family="{SANS}" font-size="15" font-weight="600">{n}</text>'
           f'<text x="18" y="{y+18}" fill="{MUTED}" font-family="{SANS}" font-size="13">{d}</text>'
           + label(420, y, l, DIM, 10).replace('<text', '<text text-anchor="end"'))
-b += label(0, 210, "Atualizado automaticamente · 28/11/2026", DIM, 9)
-open("agora.svg", "w").write(section(420, 220, "Agora", b))
+open("now.svg", "w").write(section(420, 220, "Now", b))
 
 # ---------- stack
-groups = [("Linguagens", ["Go", "Python", "C", "C++", "JavaScript", "TypeScript", "Java"]),
+groups = [("Languages", ["Go", "Python", "C", "C++", "JavaScript", "TypeScript", "Java"]),
           ("Back-end", ["Node.js", "Express", "FastAPI", "Docker"]),
           ("Front-end", ["React", "HTML", "CSS"]),
-          ("Dados", ["MySQL", "Supabase", "Prisma", "Sequelize"]),
-          ("Ferramentas", ["Git", "GitHub", "Linux", "Notion", "npm"])]
+          ("Data", ["MySQL", "Supabase", "Prisma", "Sequelize"]),
+          ("Tools", ["Git", "GitHub", "Linux", "Notion", "npm"])]
 y, out = 62, ""
 for g, items in groups:
     out += label(0, y, g, MUTED, 10)

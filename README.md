@@ -1,123 +1,19 @@
-<p align='center'>
-  <img src='https://raw.githubusercontent.com/MiguelDev-GH/MiguelDev-GH/main/meum.png' width='300px'>
-</p>
-
-
--------
-
-*Studying ***software engineering*** since February 2025 (4º period)* 💡<br>
-**IDP** - *Instituto Brasileiro de Desenvolvimento e Pesquisa* 
-
-A little more about me:
-> 📔 <a href="https://migueldev-gh.github.io/MeuPortifolio/"><b>Portifolio - My Website</b></a>
-
-<!--
-![MiguelDev GitHub stats](https://github-readme-stats.vercel.app/api?username=migueldev-gh&show_icons=true&theme=transparent) <div> [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=migueldev-gh&layout=donut&theme=transparent)](https://github.com/anuraghazra/github-readme-stats) </div>
-
-[![Miguel's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MiguelDev-GH&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph) 
--->
-
 <div align="center">
+  <img src="preview/banner.svg" width="900" alt="Miguel Chagas Maciel — Full-stack developer">
+  <br>
+  <img src="preview/about.svg" width="420" alt="About">
+  <img width="20">
+  <img src="preview/now.svg" width="420" alt="Now">
+  <br><br>
+  <img src="preview/stack.svg" width="900" alt="Stack">
+  <br><br>
+
+  📔 <a href="https://migueldev-gh.github.io/MeuPortifolio/"><b>Portfolio - My Website</b></a>
+
   <br><br>
   <img src="https://raw.githubusercontent.com/MiguelDev-GH/MiguelDev-GH/main/github-metrics.svg" alt="GitHub Metrics">
   <br><br>
-  
-  ![Miguel's Stats](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MiguelDev-GH&theme=github_dark)
-  <br><br>
 </div>
-
-<!--
-
-<h3 align="center">Things i have worked on:</h3>
-
-###
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"/>
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40"/>     
-<img width="12" />     
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"/>
-<img width="12" />
-
-</div>
-
-###
-
-<div align="center">
-
-**Back-End Tools**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"/>
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" 
-height="40"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40"/>
-</div>
-
-###
-
-<div align="center">
-
-**Front-End Tools**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-</div>
-
-###
-
-<div align="center">
-
-**ORM's and DB**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" height="40" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg"  height="40"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sequelize/sequelize-original.svg" height="40"/>
-          
-###
-          
-</div>
-
-<div align="center">
-
-**Other stuff used frequently**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="40"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" height="40"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original.svg" 
-height="40"/>
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pypi/pypi-original.svg" 
-height="40">
-</div>
-
-###
-
--->
 
 # My projects
 
