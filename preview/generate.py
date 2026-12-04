@@ -66,17 +66,18 @@ b += ico("archlinux", 104, y-14) + f'<text x="130" y="{y}" fill="{TXT}" font-fam
 b += ico("ubuntu", 226, y-14) + f'<text x="252" y="{y}" fill="{TXT}" font-family="{SANS}" font-size="14">Ubuntu</text>'
 open("about.svg", "w").write(section(420, 220, "About", b))
 
-# ---------- now
-now = [("Omni", "Go", "Monitoring and security"),
-       ("BenTester", "Python", "AI-powered pentester, team project")]
-b = ""
-for i, (n, l, d) in enumerate(now):
-    y = 62 + i*44
-    b += (f'<rect x="0" y="{y-10}" width="6" height="6" fill="{WHITE if i==0 else MUTED if i==1 else DIM}"/>'
-          f'<text x="18" y="{y}" fill="{WHITE}" font-family="{SANS}" font-size="15" font-weight="600">{n}</text>'
-          f'<text x="18" y="{y+18}" fill="{MUTED}" font-family="{SANS}" font-size="13">{d}</text>'
-          + label(420, y, l, DIM, 10).replace('<text', '<text text-anchor="end"'))
-open("now.svg", "w").write(section(420, 220, "Now", b))
+# ---------- cool projects (header + one linked SVG per project)
+projects = [("Omni", "Go", "Monitoring and security"),
+            ("BenTester", "Python", "AI-powered pentester, team project")]
+open("cool.svg", "w").write(svg(420, 40, label(0, 14, "Cool Projects", WHITE, 11) + motif(386, 5, 8),
+     '<line x1="0" y1="28" x2="420" y2="28" stroke="%s" stroke-opacity=".6"/>' % DIM))
+for i, (n, l, d) in enumerate(projects):
+    y = 20
+    body = (f'<rect x="0" y="{y-10}" width="6" height="6" fill="{WHITE if i==0 else MUTED}"/>'
+            f'<text x="18" y="{y}" fill="{WHITE}" font-family="{SANS}" font-size="15" font-weight="600">{n} ↗</text>'
+            f'<text x="18" y="{y+18}" fill="{MUTED}" font-family="{SANS}" font-size="13">{d}</text>'
+            + label(420, y, l, DIM, 10).replace('<text', '<text text-anchor="end"'))
+    open(f"project-{n.lower()}.svg", "w").write(svg(420, 48, body))
 
 # ---------- stack
 groups = [("Languages", ["Go", "Python", "C", "C++", "JavaScript", "TypeScript", "Java"]),
